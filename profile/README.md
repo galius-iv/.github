@@ -15,6 +15,13 @@ from it.
 - 🎮 **Live games:** [games waiting and under way](https://galius-iv.github.io/games.html)
 - 💬 **Discord:** [join the community](https://discord.gg/XdEABUBC6Z)
 
+### Get Deadlock 2
+
+OpenDeadlock needs the original game. Buy Deadlock II: Shrine Wars here:
+
+- 🛒 **GOG:** [Deadlock II: Shrine Wars on GOG.com](https://www.gog.com/game/deadlock_2_shrine_wars)
+- 🛒 **Steam:** [Deadlock II: Shrine Wars on Steam](https://store.steampowered.com/app/328450)
+
 ### Contributing
 
 Want to help, report a bug, or suggest something? **Write to us on
